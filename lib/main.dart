@@ -1,6 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:workmanager/workmanager.dart';
+import 'package:myapp/background/tasks.dart';
+import 'package:myapp/ui/scheduler_screen.dart'; // Assuming this path
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Workmanager().initialize(callbackDispatcher, isInDebugMode: true); // Set to false for production
   runApp(const MyApp());
 }
 
