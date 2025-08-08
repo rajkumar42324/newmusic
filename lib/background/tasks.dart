@@ -2,7 +2,6 @@ import 'dart:async';
 
 import 'package:audio_service/audio_service.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter_native_timezone/flutter_native_timezone.dart';
 import 'package:workmanager/workmanager.dart';
 
 import 'package:myapp/services/audio_player_service.dart';

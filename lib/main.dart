@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:workmanager/workmanager.dart';
 import 'package:myapp/background/tasks.dart';
-import 'package:myapp/ui/scheduler_screen.dart'; // Assuming this path
+// Assuming this path
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
